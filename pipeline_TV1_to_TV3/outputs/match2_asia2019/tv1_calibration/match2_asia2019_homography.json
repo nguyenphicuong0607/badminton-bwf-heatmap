@@ -1,0 +1,148 @@
+{
+  "video_id": "match2_asia2019",
+  "bg_path": "pipeline_TV1_to_TV3/outputs/match2_asia2019/tv1_calibration/match2_asia2019_bg.png",
+  "img_w": 1280,
+  "img_h": 720,
+  "fps": 50.0,
+  "preset": "tv1_auto_matrix_v2",
+  "calibration_source": "tv1_auto_in_memory_adapted",
+  "tv1_validation": {
+    "is_valid": true,
+    "status": "ok",
+    "confidence": 0.9753,
+    "correspondence_count": 15,
+    "mean_reprojection_error_px": 0.708,
+    "max_reprojection_error_px": 1.406,
+    "bwf_errors_m": {
+      "doubles_long_y_err_m": 0.0026,
+      "left_singles_sideline_x_err_m": 0.0015,
+      "center_line_x_err_m": 0.0211,
+      "right_singles_sideline_x_err_m": 0.0107
+    },
+    "checks": {
+      "min_lines_detected": true,
+      "corners_and_homography": true,
+      "convex_oriented_quad": true,
+      "perspective_trapezoid": true,
+      "reprojection_consistency": true,
+      "homography_well_conditioned": true,
+      "bwf_metric_ratios": true,
+      "net_floor_projection_sane": true
+    },
+    "reasons": []
+  },
+  "court_dims_m": {
+    "width_doubles": 6.1,
+    "length": 13.4,
+    "tramline": 0.46,
+    "width_singles": 5.18,
+    "net_y": 6.7,
+    "short_service_from_net": 1.98,
+    "doubles_long_from_baseline": 0.76
+  },
+  "image_points_px": [
+    [
+      393.19,
+      348.99
+    ],
+    [
+      884.92,
+      348.11
+    ],
+    [
+      309.21,
+      513.33
+    ],
+    [
+      969.97,
+      511.29
+    ],
+    [
+      233.64,
+      661.21
+    ],
+    [
+      1046.31,
+      657.75
+    ]
+  ],
+  "court_points_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      6.1,
+      0.0
+    ],
+    [
+      0.0,
+      8.68
+    ],
+    [
+      6.1,
+      8.68
+    ],
+    [
+      0.0,
+      13.4
+    ],
+    [
+      6.1,
+      13.4
+    ]
+  ],
+  "H_img_to_court": [
+    [
+      0.045730147446379245,
+      0.023369390122808604,
+      -26.13624272866348
+    ],
+    [
+      0.000469752052886968,
+      0.2628408674594944,
+      -91.91423445250385
+    ],
+    [
+      -1.5447745599809418e-05,
+      0.007746578584100836,
+      1.0
+    ]
+  ],
+  "H_court_to_img": [
+    [
+      81.17912148930469,
+      -18.805904081723313,
+      393.1869468853138
+    ],
+    [
+      0.07911845733584263,
+      3.774440434491565,
+      348.99266222811514
+    ],
+    [
+      0.000641137069577867,
+      -0.02952950825882549,
+      1.0
+    ]
+  ],
+  "reproj_err_cm_dlt": {
+    "mean": 1.5631,
+    "max": 3.1014
+  },
+  "reproj_err_px_dlt": {
+    "mean": 0.7084,
+    "max": 1.4056
+  },
+  "cm_per_px_near_mid": {
+    "x": 0.875,
+    "y": 3.5377
+  },
+  "cm_per_px_near_base": {
+    "x": 0.7507,
+    "y": 2.6044
+  },
+  "bg_filter_version": 2,
+  "source_video_name": "match2_asia2019.mp4",
+  "source_video_size": 352181571
+}

@@ -1,0 +1,33 @@
+{
+  "total_frames": 1931,
+  "fps": 15.0,
+  "video_duration_s": 128.73,
+  "valid_frames": 1638,
+  "valid_ratio_pct": 84.83,
+  "active_play_duration_s": 109.2,
+  "outliers_rejected": 14,
+  "jump_smash_frames_fixed": 9,
+  "short_gap_frames_interpolated": 13,
+  "kalman_applied": true,
+  "validation": {
+    "ok": true,
+    "fps": 15.0,
+    "fps_source": "tv1",
+    "tv1_frame_size": [
+      1222,
+      1078
+    ],
+    "tv2_frame_size": null,
+    "rescaled_tv2": false,
+    "scale_xy": [
+      1.0,
+      1.0
+    ],
+    "y_origin_offset_m": 6.7,
+    "auto_generated_polygon": false,
+    "det_H_m": 0.004655128806136038,
+    "warnings": []
+  },
+  "processing_time_s": 0.2317,
+  "processing_fps": 8335.5
+}

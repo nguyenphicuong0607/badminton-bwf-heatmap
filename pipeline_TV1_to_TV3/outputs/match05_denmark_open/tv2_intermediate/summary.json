@@ -1,0 +1,78 @@
+{
+  "video_id": "match05_denmark_open",
+  "video_path": "match05_denmark_open.mp4",
+  "video_fps": 30.0,
+  "stride": 2,
+  "sample_fps": 15.0,
+  "range_sec": [
+    0.0,
+    128.73
+  ],
+  "sampled_frames": 1931,
+  "valid_frames": 1738,
+  "valid_pct": 90.01,
+  "reject_counts": {
+    "cut_margin": 25,
+    "no_blob": 37,
+    "camera_cut": 131
+  },
+  "homography_reproj_cm_mean": 0.882,
+  "model_tag": "final_diff_mask_gn",
+  "use_tta": true,
+  "stats": {
+    "valid_frames": 1738,
+    "valid_duration_sec": 115.87,
+    "valid_duration_min": 1.93,
+    "mean_pos_m": {
+      "x": 2.805,
+      "y": 10.378
+    },
+    "std_pos_m": {
+      "x": 0.925,
+      "y": 1.17
+    },
+    "y_bounds_m": [
+      6.7,
+      8.93,
+      11.17,
+      13.4
+    ],
+    "x_bounds_m": [
+      0.46,
+      2.19,
+      3.91,
+      5.64
+    ],
+    "zone_3x3_pct": [
+      [
+        2.3,
+        4.78,
+        2.07
+      ],
+      [
+        15.82,
+        50.86,
+        4.89
+      ],
+      [
+        8.29,
+        8.4,
+        2.59
+      ]
+    ],
+    "depth_pct": {
+      "front_net": 9.15,
+      "mid": 71.58,
+      "back_base": 19.28
+    },
+    "width_pct": {
+      "left": 26.41,
+      "center": 64.04,
+      "right": 9.55
+    },
+    "smoothed_est_distance_m": 171.9,
+    "smoothed_avg_speed_mps": 1.49
+  },
+  "demo": null,
+  "runtime_sec": 74.5
+}

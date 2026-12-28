@@ -1,0 +1,36 @@
+{
+  "match_id": "match1_denmark_test",
+  "gt_method": "independent_8pt_H_gt_blind_foot_midpoint",
+  "tv1_homography_vs_H_gt": {
+    "gt_click_fit_mean_px": 0.76,
+    "gt_click_fit_max_px": 1.97,
+    "tv1_vs_gt_8pts_mean_px": 1.45,
+    "tv1_vs_gt_8pts_max_px": 3.81,
+    "tv1_vs_gt_8pts_mean_cm": 2.4,
+    "tv1_vs_gt_8pts_max_cm": 5.25,
+    "tv1_vs_gt_singles_grid_mean_cm": 1.62,
+    "tv1_vs_gt_singles_grid_p95_cm": 2.78,
+    "tv1_vs_gt_singles_grid_max_cm": 3.5
+  },
+  "end_to_end_tv3_vs_gt": {
+    "n_matched": 32,
+    "mean_cm": 12.11,
+    "median_cm": 9.34,
+    "p90_cm": 21.56,
+    "p95_cm": 33.19,
+    "rmse_cm": 16.11,
+    "max_cm": 52.61,
+    "bias_dx_cm": -0.6,
+    "bias_dy_cm": 5.35,
+    "grid_3x3_acc_pct": 93.75,
+    "grid_3x3_n": 32
+  },
+  "filter_audit_stratified": {
+    "TP_kept_play": 32,
+    "FP_kept_nonplay": 8,
+    "TN_rej_nonplay": 10,
+    "FN_rej_play": 0,
+    "kept_purity_pct": 80.0,
+    "rejected_true_nonplay_pct": 100.0
+  }
+}

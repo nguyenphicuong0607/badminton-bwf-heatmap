@@ -1,0 +1,2 @@
+match_id,matched_samples,err_xy_mean_cm,err_xy_median_cm,err_xy_p95_cm,err_xy_max_cm,err_x_mean_cm,err_y_mean_cm,tv3_span_s,video_exists,frames_read,elapsed_s,read_fps
+match1_denmark_test,32,12.11,9.34,33.2,52.6,3.88,10.92,900.0,True,1576,0.594,2655.3

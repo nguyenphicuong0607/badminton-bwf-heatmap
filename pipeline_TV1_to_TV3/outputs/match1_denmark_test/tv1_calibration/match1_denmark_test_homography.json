@@ -1,0 +1,148 @@
+{
+  "video_id": "match1_denmark_test",
+  "bg_path": "pipeline_TV1_to_TV3/outputs/match1_denmark_test/tv1_calibration/match1_denmark_test_bg.png",
+  "img_w": 1280,
+  "img_h": 720,
+  "fps": 30.0,
+  "preset": "tv1_auto_matrix_v2",
+  "calibration_source": "tv1_auto_base_model",
+  "tv1_validation": {
+    "is_valid": true,
+    "status": "ok",
+    "confidence": 0.9802,
+    "correspondence_count": 15,
+    "mean_reprojection_error_px": 0.614,
+    "max_reprojection_error_px": 1.041,
+    "bwf_errors_m": {
+      "doubles_long_y_err_m": 0.0065,
+      "left_singles_sideline_x_err_m": 0.0023,
+      "center_line_x_err_m": 0.0086,
+      "right_singles_sideline_x_err_m": 0.0133
+    },
+    "checks": {
+      "min_lines_detected": true,
+      "corners_and_homography": true,
+      "convex_oriented_quad": true,
+      "perspective_trapezoid": true,
+      "reprojection_consistency": true,
+      "homography_well_conditioned": true,
+      "bwf_metric_ratios": true,
+      "net_floor_projection_sane": true
+    },
+    "reasons": []
+  },
+  "court_dims_m": {
+    "width_doubles": 6.1,
+    "length": 13.4,
+    "tramline": 0.46,
+    "width_singles": 5.18,
+    "net_y": 6.7,
+    "short_service_from_net": 1.98,
+    "doubles_long_from_baseline": 0.76
+  },
+  "image_points_px": [
+    [
+      444.69,
+      265.5
+    ],
+    [
+      833.77,
+      265.19
+    ],
+    [
+      368.28,
+      464.6
+    ],
+    [
+      913.11,
+      463.51
+    ],
+    [
+      293.85,
+      658.56
+    ],
+    [
+      990.25,
+      656.37
+    ]
+  ],
+  "court_points_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      6.1,
+      0.0
+    ],
+    [
+      0.0,
+      8.68
+    ],
+    [
+      6.1,
+      8.68
+    ],
+    [
+      0.0,
+      13.4
+    ],
+    [
+      6.1,
+      13.4
+    ]
+  ],
+  "H_img_to_court": [
+    [
+      0.03345205651470279,
+      0.012837745218078442,
+      -18.2842505841265
+    ],
+    [
+      0.00010466705510682777,
+      0.13062284297843388,
+      -34.72706254432801
+    ],
+    [
+      -9.312013355875398e-06,
+      0.004301907714247718,
+      1.0
+    ]
+  ],
+  "H_court_to_img": [
+    [
+      64.10230228912336,
+      -20.945393368829617,
+      444.6905725388582
+    ],
+    [
+      0.050068417026509944,
+      7.619006348164845,
+      265.5011734616159
+    ],
+    [
+      0.0003815317856121639,
+      -0.03297130596686729,
+      1.0
+    ]
+  ],
+  "reproj_err_cm_dlt": {
+    "mean": 1.1667,
+    "max": 1.9768
+  },
+  "reproj_err_px_dlt": {
+    "mean": 0.6142,
+    "max": 1.0407
+  },
+  "cm_per_px_near_mid": {
+    "x": 1.0515,
+    "y": 2.7475
+  },
+  "cm_per_px_near_base": {
+    "x": 0.8759,
+    "y": 1.9071
+  },
+  "bg_filter_version": 2,
+  "source_video_name": "match1_denmark_test.mp4",
+  "source_video_size": 56126759
+}

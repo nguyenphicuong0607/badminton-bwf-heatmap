@@ -1,0 +1,80 @@
+{
+  "video_id": "match_test",
+  "video_path": "match_test.mp4",
+  "video_fps": 30.0,
+  "stride": 2,
+  "sample_fps": 15.0,
+  "range_sec": [
+    0.0,
+    1629.4
+  ],
+  "sampled_frames": 24441,
+  "valid_frames": 22166,
+  "valid_pct": 90.69,
+  "reject_counts": {
+    "cut_margin": 9,
+    "jump_outlier": 1293,
+    "out_of_near_court": 695,
+    "no_blob": 52,
+    "camera_cut": 226
+  },
+  "homography_reproj_cm_mean": 0.0,
+  "model_tag": "final_diff_mask_gn",
+  "use_tta": true,
+  "stats": {
+    "valid_frames": 22166,
+    "valid_duration_sec": 1477.73,
+    "valid_duration_min": 24.63,
+    "mean_pos_m": {
+      "x": 2.879,
+      "y": 10.038
+    },
+    "std_pos_m": {
+      "x": 0.897,
+      "y": 1.18
+    },
+    "y_bounds_m": [
+      6.7,
+      8.93,
+      11.17,
+      13.4
+    ],
+    "x_bounds_m": [
+      0.46,
+      2.19,
+      3.91,
+      5.64
+    ],
+    "zone_3x3_pct": [
+      [
+        4.78,
+        7.93,
+        4.07
+      ],
+      [
+        14.56,
+        47.16,
+        5.76
+      ],
+      [
+        5.88,
+        6.55,
+        3.31
+      ]
+    ],
+    "depth_pct": {
+      "front_net": 16.78,
+      "mid": 67.48,
+      "back_base": 15.74
+    },
+    "width_pct": {
+      "left": 25.23,
+      "center": 61.63,
+      "right": 13.14
+    },
+    "smoothed_est_distance_m": 4303.1,
+    "smoothed_avg_speed_mps": 2.73
+  },
+  "demo": null,
+  "runtime_sec": 453.7
+}

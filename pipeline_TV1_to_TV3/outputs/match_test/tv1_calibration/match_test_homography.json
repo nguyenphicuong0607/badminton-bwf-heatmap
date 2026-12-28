@@ -1,0 +1,148 @@
+{
+  "video_id": "match_test",
+  "bg_path": "pipeline_TV1_to_TV3/outputs/match_test/tv1_calibration/match_test_bg.png",
+  "img_w": 640,
+  "img_h": 360,
+  "fps": 30.0,
+  "preset": "tv1_auto_matrix_v2",
+  "calibration_source": "tv1_auto_bwf_cross_ratio",
+  "tv1_validation": {
+    "is_valid": true,
+    "status": "ok",
+    "confidence": 1.0,
+    "correspondence_count": 15,
+    "mean_reprojection_error_px": 0.0,
+    "max_reprojection_error_px": 0.0,
+    "bwf_errors_m": {
+      "doubles_long_y_err_m": 0.0,
+      "left_singles_sideline_x_err_m": 0.0,
+      "center_line_x_err_m": 0.0,
+      "right_singles_sideline_x_err_m": 0.0
+    },
+    "checks": {
+      "min_lines_detected": true,
+      "corners_and_homography": true,
+      "convex_oriented_quad": true,
+      "perspective_trapezoid": true,
+      "reprojection_consistency": true,
+      "homography_well_conditioned": true,
+      "bwf_metric_ratios": true,
+      "net_floor_projection_sane": true
+    },
+    "reasons": []
+  },
+  "court_dims_m": {
+    "width_doubles": 6.1,
+    "length": 13.4,
+    "tramline": 0.46,
+    "width_singles": 5.18,
+    "net_y": 6.7,
+    "short_service_from_net": 1.98,
+    "doubles_long_from_baseline": 0.76
+  },
+  "image_points_px": [
+    [
+      200.28,
+      175.02
+    ],
+    [
+      432.29,
+      177.68
+    ],
+    [
+      153.05,
+      262.66
+    ],
+    [
+      478.6,
+      264.62
+    ],
+    [
+      106.64,
+      348.79
+    ],
+    [
+      523.61,
+      349.11
+    ]
+  ],
+  "court_points_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      6.1,
+      0.0
+    ],
+    [
+      0.0,
+      8.68
+    ],
+    [
+      6.1,
+      8.68
+    ],
+    [
+      0.0,
+      13.4
+    ],
+    [
+      6.1,
+      13.4
+    ]
+  ],
+  "H_img_to_court": [
+    [
+      0.11697074465306237,
+      0.06303525782174157,
+      -34.45945878714817
+    ],
+    [
+      -0.0071956742948210105,
+      0.6290662645570337,
+      -108.66062324093437
+    ],
+    [
+      -0.0005169866113254441,
+      0.020823210917491924,
+      1.0
+    ]
+  ],
+  "H_court_to_img": [
+    [
+      39.058458749033754,
+      -10.543418986882878,
+      200.278871346861
+    ],
+    [
+      0.8559595481180512,
+      1.3392911393443743,
+      175.02411267406075
+    ],
+    [
+      0.0023688740249543467,
+      -0.03333914832830889,
+      1.0
+    ]
+  ],
+  "reproj_err_cm_dlt": {
+    "mean": 0.0,
+    "max": 0.0
+  },
+  "reproj_err_px_dlt": {
+    "mean": 0.0,
+    "max": 0.0
+  },
+  "cm_per_px_near_mid": {
+    "x": 1.7595,
+    "y": 6.2254
+  },
+  "cm_per_px_near_base": {
+    "x": 1.4633,
+    "y": 4.3093
+  },
+  "bg_filter_version": 2,
+  "source_video_name": "match_test.mp4",
+  "source_video_size": 72931976
+}

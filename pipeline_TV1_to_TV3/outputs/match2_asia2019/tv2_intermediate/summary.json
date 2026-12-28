@@ -1,0 +1,79 @@
+{
+  "video_id": "match2_asia2019",
+  "video_path": "match2_asia2019.mp4",
+  "video_fps": 50.0,
+  "stride": 3,
+  "sample_fps": 16.667,
+  "range_sec": [
+    0.0,
+    1628.7
+  ],
+  "sampled_frames": 27145,
+  "valid_frames": 16604,
+  "valid_pct": 61.17,
+  "reject_counts": {
+    "camera_cut": 9679,
+    "cut_margin": 742,
+    "jump_outlier": 15,
+    "out_of_near_court": 105
+  },
+  "homography_reproj_cm_mean": 1.563,
+  "model_tag": "final_diff_mask_gn",
+  "use_tta": true,
+  "stats": {
+    "valid_frames": 16604,
+    "valid_duration_sec": 996.24,
+    "valid_duration_min": 16.6,
+    "mean_pos_m": {
+      "x": 3.042,
+      "y": 10.169
+    },
+    "std_pos_m": {
+      "x": 0.929,
+      "y": 1.15
+    },
+    "y_bounds_m": [
+      6.7,
+      8.93,
+      11.17,
+      13.4
+    ],
+    "x_bounds_m": [
+      0.46,
+      2.19,
+      3.91,
+      5.64
+    ],
+    "zone_3x3_pct": [
+      [
+        4.58,
+        4.28,
+        4.55
+      ],
+      [
+        10.18,
+        48.6,
+        9.01
+      ],
+      [
+        5.35,
+        7.49,
+        5.95
+      ]
+    ],
+    "depth_pct": {
+      "front_net": 13.41,
+      "mid": 67.79,
+      "back_base": 18.8
+    },
+    "width_pct": {
+      "left": 20.11,
+      "center": 60.38,
+      "right": 19.51
+    },
+    "smoothed_est_distance_m": 1748.5,
+    "smoothed_avg_speed_mps": 1.76
+  },
+  "demo": null,
+  "runtime_sec": 246.4
+}

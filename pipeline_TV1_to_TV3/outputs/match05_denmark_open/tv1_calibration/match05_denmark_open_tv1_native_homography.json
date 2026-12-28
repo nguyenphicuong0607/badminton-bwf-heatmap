@@ -1,0 +1,840 @@
+{
+  "schema_version": "1.0",
+  "video_name": "match05_denmark_open.mp4",
+  "video_stem": "match05_denmark_open_tv1_native",
+  "image_size": {
+    "width": 1222,
+    "height": 1078
+  },
+  "fps": 30.0,
+  "status": "ok",
+  "is_valid": true,
+  "calibration_source": "tv1_auto_base_model",
+  "background_image_path": "match05_denmark_open_tv1_native_background.jpg",
+  "background_method": "2-pass_temporal_median_outlier_rejected",
+  "validation": {
+    "is_valid": true,
+    "status": "ok",
+    "confidence": 0.9793,
+    "correspondence_count": 15,
+    "mean_reprojection_error_px": 0.696,
+    "max_reprojection_error_px": 1.408,
+    "bwf_errors_m": {
+      "doubles_long_y_err_m": 0.0099,
+      "left_singles_sideline_x_err_m": 0.0059,
+      "center_line_x_err_m": 0.0001,
+      "right_singles_sideline_x_err_m": 0.0097
+    },
+    "checks": {
+      "min_lines_detected": true,
+      "corners_and_homography": true,
+      "convex_oriented_quad": true,
+      "perspective_trapezoid": true,
+      "reprojection_consistency": true,
+      "homography_well_conditioned": true,
+      "bwf_metric_ratios": true,
+      "net_floor_projection_sane": true
+    },
+    "reasons": []
+  },
+  "court_spec_bwf_m": {
+    "width_doubles": 6.1,
+    "width_singles": 5.18,
+    "side_tramline": 0.46,
+    "half_length": 6.7,
+    "short_service_from_net": 1.98,
+    "doubles_long_from_net": 5.94,
+    "origin": "net_line x left_doubles_sideline (0.00, 0.00)"
+  },
+  "H_img_to_court": [
+    [
+      0.02321293,
+      0.00902786,
+      -10.62656346
+    ],
+    [
+      0.00012269,
+      0.07061816,
+      -43.08682549
+    ],
+    [
+      1.88e-06,
+      0.00301972,
+      1.0
+    ]
+  ],
+  "H_court_to_img": [
+    [
+      122.53377872,
+      -25.09977174,
+      220.64349009
+    ],
+    [
+      -0.12446685,
+      14.1824632,
+      609.75466194
+    ],
+    [
+      0.00014492,
+      -0.04277977,
+      1.0
+    ]
+  ],
+  "H_img_to_topdown": [
+    [
+      2.32138721,
+      1.05377232,
+      -1012.6563457
+    ],
+    [
+      0.01236347,
+      7.21280232,
+      -4258.6825494
+    ],
+    [
+      1.88e-06,
+      0.00301972,
+      1.0
+    ]
+  ],
+  "H_topdown_to_img": [
+    [
+      1.19976196,
+      -0.24575877,
+      168.33795556
+    ],
+    [
+      -0.00121869,
+      0.1388644,
+      590.14528829
+    ],
+    [
+      1.42e-06,
+      -0.00041887,
+      1.0
+    ]
+  ],
+  "homography_matrix": [
+    [
+      0.02321293,
+      0.00902786,
+      -10.62656346
+    ],
+    [
+      0.00012269,
+      0.07061816,
+      -43.08682549
+    ],
+    [
+      1.88e-06,
+      0.00301972,
+      1.0
+    ]
+  ],
+  "inv_homography_matrix": [
+    [
+      122.53377872,
+      -25.09977174,
+      220.64349009
+    ],
+    [
+      -0.12446685,
+      14.1824632,
+      609.75466194
+    ],
+    [
+      0.00014492,
+      -0.04277977,
+      1.0
+    ]
+  ],
+  "corners_image_px": {
+    "top_left": [
+      185.99,
+      696.92
+    ],
+    "top_right": [
+      1003.58,
+      695.42
+    ],
+    "bottom_right": [
+      1120.66,
+      986.13
+    ],
+    "bottom_left": [
+      73.29,
+      988.11
+    ]
+  },
+  "court_polygon_image_px": [
+    [
+      220.64,
+      609.75
+    ],
+    [
+      967.24,
+      608.46
+    ],
+    [
+      1119.94,
+      985.66
+    ],
+    [
+      73.56,
+      987.95
+    ]
+  ],
+  "keypoints_20": [
+    {
+      "index": 1,
+      "point_id": "NET_LD",
+      "row_name": "net_line",
+      "col_name": "left_doubles_sideline",
+      "label_vi": "Đường lưới x Biên đôi trái",
+      "court_m": [
+        0.0,
+        0.0
+      ],
+      "topdown_px": [
+        50.0,
+        50.0
+      ],
+      "image_px": [
+        220.64,
+        609.75
+      ],
+      "detected_image_px": null,
+      "reprojection_error_px": null
+    },
+    {
+      "index": 2,
+      "point_id": "NET_LS",
+      "row_name": "net_line",
+      "col_name": "left_singles_sideline",
+      "label_vi": "Đường lưới x Biên đơn trái",
+      "court_m": [
+        0.46,
+        0.0
+      ],
+      "topdown_px": [
+        96.0,
+        50.0
+      ],
+      "image_px": [
+        276.99,
+        609.66
+      ],
+      "detected_image_px": null,
+      "reprojection_error_px": null
+    },
+    {
+      "index": 3,
+      "point_id": "NET_C",
+      "row_name": "net_line",
+      "col_name": "center_line",
+      "label_vi": "Đường lưới x Đường giữa sân",
+      "court_m": [
+        3.05,
+        0.0
+      ],
+      "topdown_px": [
+        355.0,
+        50.0
+      ],
+      "image_px": [
+        594.11,
+        609.11
+      ],
+      "detected_image_px": null,
+      "reprojection_error_px": null
+    },
+    {
+      "index": 4,
+      "point_id": "NET_RS",
+      "row_name": "net_line",
+      "col_name": "right_singles_sideline",
+      "label_vi": "Đường lưới x Biên đơn phải",
+      "court_m": [
+        5.64,
+        0.0
+      ],
+      "topdown_px": [
+        614.0,
+        50.0
+      ],
+      "image_px": [
+        910.99,
+        608.56
+      ],
+      "detected_image_px": null,
+      "reprojection_error_px": null
+    },
+    {
+      "index": 5,
+      "point_id": "NET_RD",
+      "row_name": "net_line",
+      "col_name": "right_doubles_sideline",
+      "label_vi": "Đường lưới x Biên đôi phải",
+      "court_m": [
+        6.1,
+        0.0
+      ],
+      "topdown_px": [
+        660.0,
+        50.0
+      ],
+      "image_px": [
+        967.24,
+        608.46
+      ],
+      "detected_image_px": null,
+      "reprojection_error_px": null
+    },
+    {
+      "index": 6,
+      "point_id": "SS_LD",
+      "row_name": "short_service_line",
+      "col_name": "left_doubles_sideline",
+      "label_vi": "Vạch giao cầu ngắn x Biên đôi trái",
+      "court_m": [
+        0.0,
+        1.98
+      ],
+      "topdown_px": [
+        50.0,
+        248.0
+      ],
+      "image_px": [
+        186.77,
+        696.86
+      ],
+      "detected_image_px": [
+        185.99,
+        696.92
+      ],
+      "reprojection_error_px": 0.783
+    },
+    {
+      "index": 7,
+      "point_id": "SS_LS",
+      "row_name": "short_service_line",
+      "col_name": "left_singles_sideline",
+      "label_vi": "Vạch giao cầu ngắn x Biên đơn trái",
+      "court_m": [
+        0.46,
+        1.98
+      ],
+      "topdown_px": [
+        96.0,
+        248.0
+      ],
+      "image_px": [
+        248.33,
+        696.75
+      ],
+      "detected_image_px": [
+        248.87,
+        696.81
+      ],
+      "reprojection_error_px": 0.545
+    },
+    {
+      "index": 8,
+      "point_id": "SS_C",
+      "row_name": "short_service_line",
+      "col_name": "center_line",
+      "label_vi": "Vạch giao cầu ngắn x Đường giữa sân",
+      "court_m": [
+        3.05,
+        1.98
+      ],
+      "topdown_px": [
+        355.0,
+        248.0
+      ],
+      "image_px": [
+        594.79,
+        696.11
+      ],
+      "detected_image_px": [
+        594.15,
+        696.17
+      ],
+      "reprojection_error_px": 0.642
+    },
+    {
+      "index": 9,
+      "point_id": "SS_RS",
+      "row_name": "short_service_line",
+      "col_name": "right_singles_sideline",
+      "label_vi": "Vạch giao cầu ngắn x Biên đơn phải",
+      "court_m": [
+        5.64,
+        1.98
+      ],
+      "topdown_px": [
+        614.0,
+        248.0
+      ],
+      "image_px": [
+        940.97,
+        695.47
+      ],
+      "detected_image_px": [
+        940.7,
+        695.54
+      ],
+      "reprojection_error_px": 0.275
+    },
+    {
+      "index": 10,
+      "point_id": "SS_RD",
+      "row_name": "short_service_line",
+      "col_name": "right_doubles_sideline",
+      "label_vi": "Vạch giao cầu ngắn x Biên đôi phải",
+      "court_m": [
+        6.1,
+        1.98
+      ],
+      "topdown_px": [
+        660.0,
+        248.0
+      ],
+      "image_px": [
+        1002.43,
+        695.36
+      ],
+      "detected_image_px": [
+        1003.58,
+        695.42
+      ],
+      "reprojection_error_px": 1.154
+    },
+    {
+      "index": 11,
+      "point_id": "DL_LD",
+      "row_name": "doubles_long_service_line",
+      "col_name": "left_doubles_sideline",
+      "label_vi": "Vạch giao cầu dài đôi x Biên đôi trái",
+      "court_m": [
+        0.0,
+        5.94
+      ],
+      "topdown_px": [
+        50.0,
+        644.0
+      ],
+      "image_px": [
+        95.93,
+        930.43
+      ],
+      "detected_image_px": [
+        95.7,
+        930.21
+      ],
+      "reprojection_error_px": 0.316
+    },
+    {
+      "index": 12,
+      "point_id": "DL_LS",
+      "row_name": "doubles_long_service_line",
+      "col_name": "left_singles_sideline",
+      "label_vi": "Vạch giao cầu dài đôi x Biên đơn trái",
+      "court_m": [
+        0.46,
+        5.94
+      ],
+      "topdown_px": [
+        96.0,
+        644.0
+      ],
+      "image_px": [
+        171.48,
+        930.27
+      ],
+      "detected_image_px": [
+        171.89,
+        930.02
+      ],
+      "reprojection_error_px": 0.476
+    },
+    {
+      "index": 13,
+      "point_id": "DL_C",
+      "row_name": "doubles_long_service_line",
+      "col_name": "center_line",
+      "label_vi": "Vạch giao cầu dài đôi x Đường giữa sân",
+      "court_m": [
+        3.05,
+        5.94
+      ],
+      "topdown_px": [
+        355.0,
+        644.0
+      ],
+      "image_px": [
+        596.62,
+        929.37
+      ],
+      "detected_image_px": [
+        597.1,
+        928.99
+      ],
+      "reprojection_error_px": 0.61
+    },
+    {
+      "index": 14,
+      "point_id": "DL_RS",
+      "row_name": "doubles_long_service_line",
+      "col_name": "right_singles_sideline",
+      "label_vi": "Vạch giao cầu dài đôi x Biên đơn phải",
+      "court_m": [
+        5.64,
+        5.94
+      ],
+      "topdown_px": [
+        614.0,
+        644.0
+      ],
+      "image_px": [
+        1021.34,
+        928.47
+      ],
+      "detected_image_px": [
+        1020.03,
+        927.97
+      ],
+      "reprojection_error_px": 1.408
+    },
+    {
+      "index": 15,
+      "point_id": "DL_RD",
+      "row_name": "doubles_long_service_line",
+      "col_name": "right_doubles_sideline",
+      "label_vi": "Vạch giao cầu dài đôi x Biên đôi phải",
+      "court_m": [
+        6.1,
+        5.94
+      ],
+      "topdown_px": [
+        660.0,
+        644.0
+      ],
+      "image_px": [
+        1096.73,
+        928.31
+      ],
+      "detected_image_px": [
+        1097.16,
+        927.78
+      ],
+      "reprojection_error_px": 0.687
+    },
+    {
+      "index": 16,
+      "point_id": "BL_LD",
+      "row_name": "baseline",
+      "col_name": "left_doubles_sideline",
+      "label_vi": "Biên ngang cuối sân x Biên đôi trái",
+      "court_m": [
+        0.0,
+        6.7
+      ],
+      "topdown_px": [
+        50.0,
+        720.0
+      ],
+      "image_px": [
+        73.56,
+        987.95
+      ],
+      "detected_image_px": [
+        73.29,
+        988.11
+      ],
+      "reprojection_error_px": 0.313
+    },
+    {
+      "index": 17,
+      "point_id": "BL_LS",
+      "row_name": "baseline",
+      "col_name": "left_singles_sideline",
+      "label_vi": "Biên ngang cuối sân x Biên đơn trái",
+      "court_m": [
+        0.46,
+        6.7
+      ],
+      "topdown_px": [
+        96.0,
+        720.0
+      ],
+      "image_px": [
+        152.56,
+        987.77
+      ],
+      "detected_image_px": [
+        152.76,
+        987.96
+      ],
+      "reprojection_error_px": 0.277
+    },
+    {
+      "index": 18,
+      "point_id": "BL_C",
+      "row_name": "baseline",
+      "col_name": "center_line",
+      "label_vi": "Biên ngang cuối sân x Đường giữa sân",
+      "court_m": [
+        3.05,
+        6.7
+      ],
+      "topdown_px": [
+        355.0,
+        720.0
+      ],
+      "image_px": [
+        597.08,
+        986.8
+      ],
+      "detected_image_px": [
+        597.84,
+        987.12
+      ],
+      "reprojection_error_px": 0.825
+    },
+    {
+      "index": 19,
+      "point_id": "BL_RS",
+      "row_name": "baseline",
+      "col_name": "right_singles_sideline",
+      "label_vi": "Biên ngang cuối sân x Biên đơn phải",
+      "court_m": [
+        5.64,
+        6.7
+      ],
+      "topdown_px": [
+        614.0,
+        720.0
+      ],
+      "image_px": [
+        1041.13,
+        985.83
+      ],
+      "detected_image_px": [
+        1039.93,
+        986.28
+      ],
+      "reprojection_error_px": 1.277
+    },
+    {
+      "index": 20,
+      "point_id": "BL_RD",
+      "row_name": "baseline",
+      "col_name": "right_doubles_sideline",
+      "label_vi": "Biên ngang cuối sân x Biên đôi phải",
+      "court_m": [
+        6.1,
+        6.7
+      ],
+      "topdown_px": [
+        660.0,
+        720.0
+      ],
+      "image_px": [
+        1119.94,
+        985.66
+      ],
+      "detected_image_px": [
+        1120.66,
+        986.13
+      ],
+      "reprojection_error_px": 0.856
+    }
+  ],
+  "lines": [
+    {
+      "name": "short_service_line",
+      "orientation": "horizontal",
+      "rho": 697.262,
+      "theta_deg": 89.895,
+      "equation": {
+        "a": 0.001833,
+        "b": 0.999998,
+        "c": -697.262
+      },
+      "votes": 804,
+      "inlier_count": 2130,
+      "endpoints": [
+        [
+          185.99,
+          696.92
+        ],
+        [
+          1003.58,
+          695.42
+        ]
+      ]
+    },
+    {
+      "name": "doubles_long_service_line",
+      "orientation": "horizontal",
+      "rho": 930.438,
+      "theta_deg": 89.861,
+      "equation": {
+        "a": 0.002427,
+        "b": 0.999997,
+        "c": -930.438
+      },
+      "votes": 865,
+      "inlier_count": 4202,
+      "endpoints": [
+        [
+          95.7,
+          930.21
+        ],
+        [
+          1097.16,
+          927.78
+        ]
+      ]
+    },
+    {
+      "name": "baseline",
+      "orientation": "horizontal",
+      "rho": 988.252,
+      "theta_deg": 89.891,
+      "equation": {
+        "a": 0.001894,
+        "b": 0.999998,
+        "c": -988.252
+      },
+      "votes": 831,
+      "inlier_count": 4127,
+      "endpoints": [
+        [
+          73.29,
+          988.11
+        ],
+        [
+          1120.66,
+          986.13
+        ]
+      ]
+    },
+    {
+      "name": "left_doubles_sideline",
+      "orientation": "vertical",
+      "rho": 424.979,
+      "theta_deg": 21.156,
+      "equation": {
+        "a": 0.932599,
+        "b": 0.360915,
+        "c": -424.979
+      },
+      "votes": 387,
+      "inlier_count": 2054,
+      "endpoints": [
+        [
+          213.82,
+          625.0
+        ],
+        [
+          73.29,
+          988.11
+        ]
+      ]
+    },
+    {
+      "name": "left_singles_sideline",
+      "orientation": "vertical",
+      "rho": 454.754,
+      "theta_deg": 18.268,
+      "equation": {
+        "a": 0.949599,
+        "b": 0.313467,
+        "c": -454.754
+      },
+      "votes": 408,
+      "inlier_count": 2438,
+      "endpoints": [
+        [
+          272.57,
+          625.0
+        ],
+        [
+          152.76,
+          987.96
+        ]
+      ]
+    },
+    {
+      "name": "center_line",
+      "orientation": "vertical",
+      "rho": -585.291,
+      "theta_deg": 179.275,
+      "equation": {
+        "a": -0.99992,
+        "b": 0.012662,
+        "c": 585.291
+      },
+      "votes": 307,
+      "inlier_count": 2162,
+      "endpoints": [
+        [
+          594.15,
+          696.17
+        ],
+        [
+          597.84,
+          987.12
+        ]
+      ]
+    },
+    {
+      "name": "right_singles_sideline",
+      "orientation": "vertical",
+      "rho": -665.626,
+      "theta_deg": 161.156,
+      "equation": {
+        "a": -0.9464,
+        "b": 0.322996,
+        "c": 665.626
+      },
+      "votes": 385,
+      "inlier_count": 2316,
+      "endpoints": [
+        [
+          916.63,
+          625.0
+        ],
+        [
+          1039.93,
+          986.28
+        ]
+      ]
+    },
+    {
+      "name": "right_doubles_sideline",
+      "orientation": "vertical",
+      "rho": -671.109,
+      "theta_deg": 158.063,
+      "equation": {
+        "a": -0.927594,
+        "b": 0.37359,
+        "c": 671.109
+      },
+      "votes": 380,
+      "inlier_count": 2071,
+      "endpoints": [
+        [
+          975.21,
+          625.0
+        ],
+        [
+          1120.66,
+          986.13
+        ]
+      ]
+    }
+  ]
+}

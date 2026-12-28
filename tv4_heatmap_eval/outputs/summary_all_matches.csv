@@ -1,0 +1,5 @@
+match,valid_rows,duration_s,span_s,total_dist_m,avg_speed_mps,p95_speed_mps,ok_pct,jump_fix_pct,interp_pct
+match05_denmark_open,1638,109.2,127.2,169.02,1.555,3.929,83.69,0.47,0.67
+match1_denmark_test,3598,239.87,895.8,329.26,1.383,3.26,26.58,0.0,0.07
+match2_asia2019,10000,599.99,923.38,1033.1,1.729,3.57,36.6,0.0,0.24
+match_test,9000,600.0,607.33,1111.11,1.854,4.115,29.75,2.6,4.47

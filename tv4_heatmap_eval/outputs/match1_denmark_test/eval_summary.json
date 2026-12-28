@@ -1,0 +1,15 @@
+{
+  "match_id": "match1_denmark_test",
+  "matched_samples": 32,
+  "err_xy_mean_cm": 12.11,
+  "err_xy_median_cm": 9.34,
+  "err_xy_p95_cm": 33.2,
+  "err_xy_max_cm": 52.6,
+  "err_x_mean_cm": 3.88,
+  "err_y_mean_cm": 10.92,
+  "tv3_span_s": 900.0,
+  "video_exists": true,
+  "frames_read": 1576,
+  "elapsed_s": 0.594,
+  "read_fps": 2655.3
+}
