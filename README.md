@@ -1,7 +1,7 @@
 # Badminton Singles Activity Heatmap (TV1 -> TV2 -> TV3 -> TV4)
 
 - **Video demo (YouTube):** https://youtu.be/453MO3eet74
-- **Link dữ liệu (Data):** `[Dán link data tại đây]`
+- **Link dữ liệu (Data):** (https://drive.google.com/file/d/1g9rhnse0buPtlGLXhSEVEMwO9GZZ6oNl/view?usp=sharing)
 - **Link nộp báo cáo:** `[Dán link báo cáo tại đây]`
 
 Hệ thống xây dựng **Bản đồ nhiệt 2D chuẩn sân BWF (`6.10 m × 6.70 m`, vùng đơn `0.46–5.64 m`)** và phân tích chiến thuật lưới `3×3` (tối đa `600 s` đánh thực).
